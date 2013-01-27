@@ -34,10 +34,8 @@ if ( isset($options['opt_ID'] ) ) {
     // do stuff if the checkbox is set
 }
 
-***
-
 ```
-
+***
 **for an image upload** :
 
 ```html
