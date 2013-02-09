@@ -24,7 +24,6 @@ echo $options['opt_ID'];
 
 ```
 
-***
 
 **for a checkbox** :
 
@@ -35,7 +34,8 @@ if ( isset($options['opt_ID'] ) ) {
 }
 
 ```
-***
+
+
 **for an image upload** :
 
 ```html
@@ -43,4 +43,4 @@ if ( isset($options['opt_ID'] ) ) {
 <img src="<?php echo $options['opt_ID']; ?>" />
 
 ```
-***
+
