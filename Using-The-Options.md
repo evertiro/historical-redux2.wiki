@@ -1,6 +1,6 @@
 # Getting and Showing your theme options.
 
-Rendering the Redux Options out on the front end is fairly simple, though a basic working knowledge is a prerequisite for using this framework.  Below are a few examples of how you could use your saved options, and assumes you have already at least setup the default options panel in the admin.  
+Rendering the Redux Options out on the front end is fairly simple, though a basic working knowledge of WordPress and PHP is a prerequisite for using this framework.  Below are a few examples of how you could use your saved options, and assumes you have already at least setup the default options panel in the admin.  
 
 ### Retrieve The Options From the Database
 
