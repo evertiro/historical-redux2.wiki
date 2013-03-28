@@ -11,7 +11,7 @@ First we need to retrieve the options values that have been saved  to the databa
 $options = get_option('opt_name');
 
 ```
-**note** that the `opt_name` should have been set near the top of your options.php file when creating the settings. (around line 113 where you'll find `$args['opt_name'] = '';`).
+**note** that the `opt_name` should have been set near the top of your options.php file when creating the settings. (around line 134 where you'll find `$args['opt_name'] = '';`).
 
 ### Use The Options
 next we can use the options in the following ways. Note that `opt_ID` below refers to the ID you set for the field.
