@@ -19,7 +19,7 @@ array(
 			'img' => 'IMG URL')
 		),// You must provide a set of key => array(value) pairs
 	'std' => '2'//this should be the key as defined above
-	)
+)
 ?>
 ```
 
