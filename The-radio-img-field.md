@@ -10,7 +10,14 @@ array(
 	'title' => __('Radio IMG Option', Redux_TEXT_DOMAIN),
 	'sub_desc' => __('This is a little space under the Field Title in the Options table', Redux_TEXT_DOMAIN),
 	'desc' => __('This is the description field, again good for additional info.', Redux_TEXT_DOMAIN),
-    'options' => array('1' => array('title' => __('Radio 1', Redux_TEXT_DOMAIN), 'img' => 'IMG URL'), '2' => array('title' => __('Radio 2', Redux_TEXT_DOMAIN), 'img' => 'IMG URL')),// You must provide a set of key => array(value) pairs
+	'options' => array(
+		'1' => array(
+			'title' => __('Radio 1', Redux_TEXT_DOMAIN), 
+			'img' => 'IMG URL'), 
+		'2' => array(
+			'title' => __('Radio 2', Redux_TEXT_DOMAIN), 
+			'img' => 'IMG URL')
+		),// You must provide a set of key => array(value) pairs
 	'std' => '2'//this should be the key as defined above
 	)
 ?>
