@@ -1,4 +1,4 @@
-The radio IMG field is aan ehancement of a basic field type. It's just a group of radio input where only one option can be selected, but instead of the user checking a box, they click on an image.
+The radio IMG field is an ehancement of a basic field type. It's just a group of radio input where only one option can be selected, but instead of the user checking a box, they click on an image.
 
 To creat a radio IMG field option you need to create an array within the $sections => fields array. Like so:
 
@@ -7,10 +7,10 @@ To creat a radio IMG field option you need to create an array within the $sectio
 array(
 	'id' => '1', //must be unique
 	'type' => 'radio_img', //the field type
-	'title' => __('Radio IMG Option', 'nhp-opts'),
-	'sub_desc' => __('This is a little space under the Field Title in the Options table', 'nhp-opts'),
-	'desc' => __('This is the description field, again good for additional info.', 'nhp-opts'),
-    'options' => array('1' => array('title' => __('Radio 1', 'nhp-opts'), 'img' => 'IMG URL'), '2' => array('title' => __('Radio 2', 'nhp-opts'), 'img' => 'IMG URL')),// You must provide a set of key => array(value) pairs
+	'title' => __('Radio IMG Option', Redux_TEXT_DOMAIN),
+	'sub_desc' => __('This is a little space under the Field Title in the Options table', Redux_TEXT_DOMAIN),
+	'desc' => __('This is the description field, again good for additional info.', Redux_TEXT_DOMAIN),
+    'options' => array('1' => array('title' => __('Radio 1', Redux_TEXT_DOMAIN), 'img' => 'IMG URL'), '2' => array('title' => __('Radio 2', Redux_TEXT_DOMAIN), 'img' => 'IMG URL')),// You must provide a set of key => array(value) pairs
 	'std' => '2'//this should be the key as defined above
 	)
 ?>
