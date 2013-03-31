@@ -11,9 +11,9 @@ array(
 	'sub_desc' => __('This is a little space under the Field Title in the Options table', Redux_TEXT_DOMAIN),
 	'desc' => __('This is the description field, again good for additional info.', Redux_TEXT_DOMAIN),
 	'options' => array(
-		'1' => __('Option 1', 'nhp-opts'), 
+		'1' => __('Option 1', Redux_TEXT_DOMAIN), 
 		'2' => __('Option 2', Redux_TEXT_DOMAIN)
-	),// You must provide a set of key => value pairs
+		),// You must provide a set of key => value pairs
 	'std' => '2'//this should be the key as defined above
 	)
 ?>
